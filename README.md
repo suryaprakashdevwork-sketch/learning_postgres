@@ -858,3 +858,5 @@ When you call `UpdateOrder()`, Go sends an UPDATE query.
 When you call `DeleteOrder()`, Go sends a DELETE query.
 
 That is the basic foundation of database programming in Go.
+#   l e a r n i n g _ p o s t g r e s  
+ 
